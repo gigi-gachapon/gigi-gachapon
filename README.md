@@ -36,8 +36,10 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
 </p>
        <br>
 <p align="center">
-$\large{\color{#875a59}\textsf{ basic dni,　i rarely block/hide }}$
-$\large{\color{#875a59}\textsf{ if i dont like u ill say }}$
+$\large{\color{#875a59}\textsf{ basic dni,　i rarely block/hide }}$ <br>
+$\large{\color{#875a59}\textsf{ if i dont like u ill say }}$ <br>
+$\large{\color{#875a59}\textsf{ social anxiety,　may be awkward }}$ <br>
+$\large{\color{#875a59}\textsf{ so469 or wtv }}$ <br>
 </p>
 
 <br>
