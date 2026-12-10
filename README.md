@@ -6,7 +6,7 @@
 
 <p align="center">
 $\huge{\color{#725352}\textsf{ mark　,　camryn　or　gigi }}$ <br>
-$\large{\color{#725352}\textsf{ he　/　they　/　it }}$ <br>
-$\normalsize{\color{#725352}\textsf{ trans　　7teen }}$ <br>
-$\small{\color{#725352}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
+$\large{\color{#7c5756}\textsf{ he　/　they　/　it }}$ <br>
+$\normalsize{\color{#875a59}\textsf{ trans　　7teen }}$ <br>
+$\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
 </p>
