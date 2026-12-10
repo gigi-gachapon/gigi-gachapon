@@ -15,18 +15,18 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
 <br>
 
 <p align="center">
-<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="55">
-</p>
-
-<br>
-
-<p align="center">
 <img src="https://file.garden/alqc1dqplE9QfpOY/Untitled487_20261210040502.webp" width="400">
 </p>
 
 <br>
 
-<p align="center">
+<p  align="center">
+<table align="center">
+  <tr>
+    <td style="vertical-align: top;" width="450">
+     <div align="center">   
+       <br>
+       <p align="center">
 $\large{\color{#875a59}\textsf{ basic dni }}$
 </p>
 
@@ -62,11 +62,36 @@ $\large{\color{#875a59}\textsf{ basic dni }}$
   ${\textsf{\color{#875a59}　*mewgenics / *tboi }}$ <br>
   ${\textsf{\color{#7c5756}　my singing monsters }}$ <br>
   ${\textsf{\color{#725352}　*tmirb　}}$ <br>
-  ${\textsf{\color{#7c5756}　solarballs　}}$ <br>
+  ${\textsf{\color{#7c5756}　*deadlock　}}$ <br>
   ${\textsf{\color{#875a59}　forsaken / die of death }}$ <br>
   ${\textsf{\color{#955a59}　utdr　}}$ <br>
   ${\textsf{\color{#875a59}　*transformers }}$ <br>
   ${\textsf{\color{#764444}　+ alot more, feel free to ask }}$ <br>
 
 </details>
-</div> 
+</div>
+
+<br>
+<br>
+
+ <p align="center">
+<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="55">
+</p>
+ </td>
+    <td style="vertical-align: top;">
+      <div align="center">
+      <br>
+<p align="right">
+<img src="https://file.garden/alqc1dqplE9QfpOY/Untitled492_20261210050643.webp" width="350">
+</p>
+        </td>
+  </tr>
+</table>
+<p  align="center">
+
+<br>
+<br>
+
+<p align="center">
+<img src="https://file.garden/alqc1dqplE9QfpOY/Untitled493_20261210052056.webp" width="100">
+</p>
