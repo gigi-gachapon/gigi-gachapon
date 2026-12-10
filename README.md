@@ -19,7 +19,6 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
 </p>
 
 <br>
-<br>
 
 <p align="center">
 <img src="https://file.garden/alqc1dqplE9QfpOY/Untitled487_20261210040502.webp" width="400">
