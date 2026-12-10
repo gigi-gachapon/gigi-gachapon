@@ -31,8 +31,11 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
   <tr>
     <td style="vertical-align: top;" width="450">
      <div align="center">   
+      <p align="center">
+<img src="https://file.garden/alqc1dqplE9QfpOY/Untitled494_20261210052856.webp" width="300">
+</p>
        <br>
-       <p align="center">
+<p align="center">
 $\large{\color{#875a59}\textsf{ basic dni }}$
 </p>
 
