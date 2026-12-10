@@ -27,8 +27,8 @@ $\large{\color{#875a59}\textsf{ basic dni }}$
 
 <br>
 
-<p align="center">
-<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="50">
+<p align="right">
+<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="100">
 </p
 <div align="center">
 <details closed>
