@@ -22,14 +22,11 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
 <br>
 
 <p align="center">
+<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="100">
 $\large{\color{#875a59}\textsf{ basic dni }}$
 </p>
 
 <br>
-
-<p align="right">
-<img src="https://file.garden/alqc1dqplE9QfpOY/ezgif.com-gif-maker_9.gif" width="100">
-</p
 <div align="center">
 <details closed>
    <summary>${\textsf{\color{#764444}　　byi　　.}}$</summary>
