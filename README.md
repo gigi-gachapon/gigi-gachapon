@@ -37,6 +37,7 @@ $\small{\color{#955a59}\textsf{　fictkin　　bmf　　w2i　}}$ <br>
        <br>
 <p align="center">
 $\large{\color{#875a59}\textsf{ basic dni,　i rarely block/hide }}$
+$\large{\color{#875a59}\textsf{ if i dont like u ill say }}$
 </p>
 
 <br>
